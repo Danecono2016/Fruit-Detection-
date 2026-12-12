@@ -2,6 +2,8 @@
 
 A convolutional neural network that looks at a photo of an apple or a tomato and says whether it is **ripe** or **rotten**. Group 13 course project; the full write-up is in `Final Report (1).docx`.
 
+**Project page:** https://danecono2016.github.io/fruit-detection/
+
 ## The problem
 
 Sorting produce by hand is slow and inconsistent: one tired worker misses a rotting tomato that spoils the rest of the crate. A camera and a trained model can grade every piece the same way, all day. This project tests how well a standard CNN can do that with a small, mixed dataset of two fruits.
